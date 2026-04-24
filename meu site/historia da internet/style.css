@@ -1,0 +1,27 @@
+body{
+    background-color: slateblue;
+}
+.net{
+    border-style: solid;
+    background-color: skyblue;
+    border-color: skyblue;
+    border-radius: 30px;
+    text-align: center;
+    width: 30rem;
+    height:4vh ;
+}
+.net2{
+    border-style: solid;
+    border-color: lightskyblue;
+    background-color: lightskyblue;
+    border-radius: 30px;
+    text-align: center;
+    width: 30rem;
+
+}
+a{
+    border-style: solid;
+    background-color: lightblue;
+    border-radius: 30px;
+    border-color: lightblue;
+}

@@ -1,0 +1,17 @@
+body{
+    background-color: tomato;
+}
+h1{
+    border-color: #f11c1c;
+    background-color: #f11c1c;
+    border-style: solid;
+    border-radius: 10px;
+    width: 30rem;
+}
+div{
+    border-style: solid;
+    background-color:#f11c1c ;
+    border-color:#f11c1c ;
+    border-radius: 30px ;
+    width:30rem ;
+}
